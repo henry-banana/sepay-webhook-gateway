@@ -5,11 +5,5 @@
       "source": "/webhooks/sepay",
       "destination": "/api/webhooks/sepay"
     }
-  ],
-  "crons": [
-    {
-      "path": "/api/cron/retry",
-      "schedule": "*/5 * * * *"
-    }
   ]
 }
